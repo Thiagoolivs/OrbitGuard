@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.env
+
+# ML artifacts
+backend/app/ml/model.joblib
+
+# Node / Vite
+node_modules/
+dist/
+frontend/.env
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
